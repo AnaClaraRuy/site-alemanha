@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alemanha - Intercâmbio e Globalização</title>
+  <style>
+    * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+ 
+body {
+  font-family:Serif bold italic, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  overflow-x: hidden;
+  margin: 20px;
+}
+ 
+header {
+  background-color: #770000;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  flex-shrink: 0;
+}
+ 
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+ 
+nav ul li {
+  display: inline-block;
+  margin: 0 10px;
+}
+ 
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+ 
+nav ul li a:hover {
+  text-decoration: underline;
+}
+ 
+.carousel {
+  width: 100%;
+  overflow: hidden;
+  height: 300px;
+  position: relative;
+  flex-shrink: 0;
+}
+ 
+.carousel img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: none;
+}
+ 
+.carousel img:first-child {
+  display: block;
+}
+ 
+.intro {
+  text-align: center;
+  padding: 2rem;
+  flex: 1;
+}
+ 
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+ 
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-decoration: none;
+  color: #333;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+ 
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+ 
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+ 
+.card h3 {
+  padding: 10px;
+  text-align: center;
+}
+ 
+.country-info {
+  text-align: center;
+  padding: 0.2rem 2rem 2rem 2rem; /* 1rem topo, 2rem lados, 2rem fundo */
+  flex: 1;
+  margin-top: 0; /* remove espaço extra acima */
+}
+ 
+.country-info h2 {
+  margin-top: 0;       /* mantém o h2 próximo do header */
+  margin-bottom: 1rem; /* desce o parágrafo 1rem = 16px */
+}
+ 
+ 
+.images-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+ 
+.images-container img {
+  width: 500px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+ 
+footer {
+  background: #770000;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+ 
+/* Espaço extra para que o conteúdo não fique coberto pelo footer */
+body > *:not(footer) {
+  margin-bottom: 60px;
+}
+ 
+</style>
+ 
+</head>
+<body>
+  <header>
+    <h1>Alemanha</h1>
+    <img src="https://flagcdn.com/w40/de.png"
+       alt="Bandeira do Brasil"
+       style="width: 30px; height: 20px; vertical-align: middle;">
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="paises.html">Países</a></li>
+      </ul>
+    </nav>
+  </header>
+ 
+  <section class="country-info">
+    <h1>Bem-vindo(a) a Alemanha!✈💖</h1>
+   
+    <div class="country-info">
+      <img src="images/bandeira2.jpg" alt="Imagem do país">
+    </div>
+   
+        <!-- Player de áudio -->
+    <audio controls>
+    <source src="audio1.mp3" type="audio/mpeg">
+    </audio>  
+ 
+   
+    <p style="font-style: italic;">"Oi! Tudo bem? Seja bem vindo a uma viajem virtual pela Alemanha!"</p>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+ 
+ 
+ 
+    <p><h3>CONHECENDO A ALEMANHA! </h3><br> A Alemanha é um país que combina tradição e inovação em cada detalhe.<br>
+    Localizada no coração da Europa, é reconhecida pela rica cultura,
+    pela gastronomia diversificada, <br> por sua forte economia
+    e pela sua tecnologia de ponta.<br> Conhecer a Alemanha
+    é mergulhar em uma das nações mais fascinantes do mundo!</p>
+ 
+  <div class="images-container">
+      <img src="images/alemanha.jpg" alt="Imagem do país">
+      <img src="images/germany.jpg" alt="Imagem do país">
+    </div>
+         
+    <br><br><br><p><h3>🕰️ HISTÓRIA </h3><br> A Alemanha foi unificada em 1871, sob a liderança do chanceler Otto von Bismarck, tornando-se uma potência europeia. <br>
+    O país teve papel central nas duas Guerras Mundiais, sofrendo grandes perdas e divisões após 1945.<br> Com o fim da Segunda Guerra,
+    foi separada em Alemanha Ocidental (capitalista) e Alemanha Oriental (socialista), divididas pelo Muro de Berlim.<br>
+    A reunificação aconteceu em 1990, após a queda do muro em 1989, marcando o início de um período de crescimento e estabilidade.</p>
+ 
+    <div class="images-container">
+      <img src="images/história.jpg" alt="Imagem do país">
+      <img src="images/history.jpg" alt="Imagem do país">
+    </div>
+         
+ 
+ 
+    <br><br><br><p><h3>🎭 CULTURA </h3><br> A cultura alemã é marcada pela disciplina, pontualidade e eficiência.<br>
+     O país é berço de grandes músicos, como Beethoven e Bach, filósofos como Kant e Nietzsche,e cientistas como Albert Einstein. <br>
+     A Alemanha valoriza muito a educação, as artes, a música clássica e a preservação ambiental.<br>
+     Seus teatros, museus e festivais culturais são reconhecidos mundialmente.
+ 
+     <div class="images-container">
+      <img src="images/cultura.jpg" alt="Imagem do país">
+      <img src="images/alberteinstein.jpg" alt="Imagem do país">
+    </div>
+         
+ 
+    <br><br><br><p><h3>📍 LOCALIZAÇÃO </h3><br> Situada na Europa Central. <br>
+    Faz fronteira com nove países, incluindo França, Áustria, Suíça e Polônia.<br>
+    Capital: Berlim.<br>
+    Clima temperado, com invernos frios e verões moderados.<br>
+ 
+     <div class="images-container">
+      <img src="images/localizaçao.jpg" alt="Imagem do país">
+      <img src="images/mapa.jpg" alt="Imagem do país">
+    </div>
+         
+    <br><br><br><p><h3>🎉 TRADIÇÕES </h3><br>
+    Entre as tradições mais conhecidas está a Oktoberfest, o maior festival de cerveja do mundo, realizado em Munique. <br>
+    O Natal é uma época muito celebrada, com os famosos mercados natalinos (Weihnachtsmärkte) e o calendário do advento. <br>
+    Na Páscoa, é comum pintar ovos coloridos e fazer caças aos ovos.<br> O Dia da Unidade Alemã, em 3 de outubro, celebra a reunificação do país em 1990.<br>
+ 
+     <div class="images-container">
+      <img src="images/oktoberfest.jpg" alt="Imagem do país">
+      <img src="images/tradiçoes.jpg" alt="Imagem do país">
+    </div>
+ 
+   
+    <br><br><br><p><h3>🏰 MONUMENTOS HISTÓRICOS </h3><br> A Alemanha possui muitos monumentos e construções de grande valor histórico.<br>
+     Entre eles estão o Portão de Brandemburgo, símbolo da unidade alemã; o Castelo de Neuschwanstein, na Baviera, que inspirou o castelo da Disney; <br>
+     a Catedral de Colônia, uma das maiores igrejas góticas da Europa; e o Memorial do Holocausto, em Berlim, que homenageia as vítimas do nazismo.<br>
+ 
+     <div class="images-container">
+      <img src="images/monumento.jpg" alt="Imagem do país">
+      <img src="images/catedral.jpg" alt="Imagem do país">
+    </div>
+ 
+    <br><br><br><p><h3>🍽️ GASTRONOMIA </h3><br>A culinária alemã é diversificada e saborosa.<br>
+        Entre os pratos mais típicos estão as salsichas (Wurst), o chucrute (Sauerkraut), o bife empanado (Schnitzel), o pretzel e a sobremesa Apfelstrudel (torta de maçã). <br> A cerveja é parte importante da cultura gastronômica,
+        com centenas de tipos regionais produzidos em todo o país. <br>
+ 
+     <div class="images-container">
+      <img src="images/culinaria.jpg" alt="Imagem do país">
+      <img src="images/gastronomia.jpg" alt="Imagem do país">
+    </div>
+ 
+    <br><br><br><p><h3>💼 MERCADO DE TRABALHO </h3><br> A Alemanha tem uma das economias mais fortes e estáveis do planeta.<br>
+        Os principais setores são engenharia, tecnologia, automóveis, química, energia renovável e saúde. <br>
+        O país busca constantemente profissionais qualificados e oferece boas oportunidades para imigrantes especializados. <br>
+        O salário mínimo é alto e o equilíbrio entre vida pessoal e profissional é valorizado nas empresas.<br>
+ 
+     <div class="images-container">
+      <img src="images/industria.jpg" alt="Imagem do país">
+       <img src="images/tecnologia.jpg" alt="Imagem do país">
+ 
+    </div>
+ 
+ 
+    <br><br><br><p><h3>💡 CURIOSIDADES </h3><br> -O país tem mais de 25 mil castelos, muitos abertos à visitação. <br>
+        -As rodovias alemãs (Autobahnen) possuem trechos sem limite de velocidade.<br>
+        -A invenção do livro impresso foi feita pelo alemão Johannes Gutenberg.<br>
+        -A Alemanha é uma das maiores potências industriais e exportadoras do mundo e se destaca pelo uso de tecnologia sustentável.<br>
+ 
+     <div class="images-container">
+      <img src="images/curiosidade.jpg" alt="Imagem do país">
+    <img src="images/castelo.jpg" alt="Imagem do país">
+     </div>
+ 
+ 
+  </section>
+ 
+  <footer>
+    <p>© 2025 Intercâmbio e Globalização - Projeto Escolar</p>
+  </footer>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Botão Voltar ao Topo</title>
+  <style>
+    body {
+      height: 2000px; /* só pra ter rolagem */
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+ 
+    /* Estilo do botão */
+    #btnTopo {
+      display: none; /* escondido até rolar a página */
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      z-index: 99;
+      background-color: #7d0000;
+      color: white;
+      border: none;
+      outline: none;
+      cursor: pointer;
+      padding: 12px 16px;
+      border-radius: 50%;
+      font-size: 20px;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+      transition: 0.3s;
+    }
+ 
+    #btnTopo:hover {
+      background-color: #f8c200;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+ 
+  <h1></h1>
+  <p>Role a página para baixo para ver o botão aparecer.</p>
+ 
+  <!-- Botão -->
+  <button id="btnTopo" title="Voltar ao topo">↑</button>
+ 
+  <script>
+    // Pegar o botão
+    const btn = document.getElementById("btnTopo");
+ 
+    // Mostrar o botão quando o usuário rolar 100px pra baixo
+    window.onscroll = function() {
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+ 
+    // Quando clicar, volta pro topo suave
+    btn.addEventListener("click", function() {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>
+  
+</body>
+</html>
+ 
